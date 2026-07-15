@@ -1,0 +1,9 @@
+click
+python-dotenv
+google-generativeai
+pydantic
+rich
+gitpython
+tree-sitter
+tree-sitter-c
+tree-sitter-cpp

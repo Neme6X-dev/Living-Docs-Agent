@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: living-docs-agent
+Version: 0.1.0
+Summary: Agent de mise à jour automatique de documentation à partir des changements de code
+Requires-Python: >=3.11
+Requires-Dist: click
+Requires-Dist: python-dotenv
+Requires-Dist: google-generativeai
+Requires-Dist: pydantic
+Requires-Dist: rich
+Requires-Dist: gitpython
+Requires-Dist: tree-sitter
+Requires-Dist: tree-sitter-c
+Requires-Dist: tree-sitter-cpp
